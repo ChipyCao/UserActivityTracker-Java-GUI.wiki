@@ -16,6 +16,7 @@ id, type, counter_name, counter_value, date_of_change, user_id
 
 ## SECTION 1
 <a href="https://imgur.com/t1btq8b"><img src="https://i.imgur.com/t1btq8b.png" title="source: imgur.com" /></a>
+
 - Lable1: "Month"
     - next to it: A field with the current month
 - Label2: “Nb users in X”, where X is the current month, 
