@@ -40,7 +40,7 @@ id, type, counter_name, counter_value, date_of_change, user_id
 - A checkbox called: "All Users"
 - Two buttons:
     - Show selected counters: 
-        -If "All Users" is unticked, then we will display in another table, for the user selected in the previous table, all the counters that have been 
+        - If "All Users" is unticked, then we will display in another table, for the user selected in the previous table, all the counters that have been 
         selected in the "Selected Counters" list.
     - Show all counters
             
