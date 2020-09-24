@@ -25,7 +25,7 @@ id, type, counter_name, counter_value, date_of_change, user_id
          - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
 - Button called "Switch to Section 2"
 
-![](<a href="https://imgur.com/Vlb47ac"><img src="https://i.imgur.com/Vlb47ac.png" title="source: imgur.com" /></a>)
+<a href="https://imgur.com/t1btq8b"><img src="https://i.imgur.com/t1btq8b.png" title="source: imgur.com" /></a>
     
 
 
