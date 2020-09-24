@@ -30,7 +30,24 @@ id, type, counter_name, counter_value, date_of_change, user_id
 
 ###  SECTION 2
 <a href="https://imgur.com/5jISOoO"><img src="https://i.imgur.com/5jISOoO.png" title="source: imgur.com" /></a>
-    
+
+- Two JDateChoosers called "Start Date" and "End Date" which we can modify, and which, by default have the current date.
+- A table which displays the users who were active between the 2 specified dates.
+    - In the event of a date being changed, the code executes a query which brings all the users who have been active between the new dates.
+- Two JLists:  Available counters and Selected counters.
+    - Available counters: A list containing all the possible counters that we have.
+    - Selected counters: A list in which we can add counters by selecting them from the previous list and pressing the "Add" button. We can also remove counters by selecting them and pressing the "Remove" button.
+- A checkbox called: "All Users"
+- Two buttons:
+    - Show selected counters: 
+        -If "All Users" is unticked, then we will display in another table, for the user selected in the previous table, all the counters that have been 
+        selected in the "Selected Counters" list.
+    - Show all counters
+            
+
+
+
+
 
 
 
