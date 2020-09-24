@@ -16,7 +16,6 @@ id, type, counter_name, counter_value, date_of_change, user_id
 
 ## SECTION 1
 <a href="https://imgur.com/t1btq8b"><img src="https://i.imgur.com/t1btq8b.png" title="source: imgur.com" /></a>
-
 - Lable1: "Month"
     - next to it: A field with the current month
 - Label2: “Nb users in X”, where X is the current month, 
@@ -25,7 +24,8 @@ id, type, counter_name, counter_value, date_of_change, user_id
 - Button called “Show users”.
        - when pressed, triggers a pop-up of a table with all the users that were active in that month
 <a href="https://imgur.com/p3AGHcc"><img src="https://i.imgur.com/p3AGHcc.png" title="source: imgur.com" /></a>
-         - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
+
+      - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
 - Button called "Switch to Section 2"
 
 
