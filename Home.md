@@ -28,7 +28,8 @@ id, type, counter_name, counter_value, date_of_change, user_id
 
 - Button called "Switch to Section 2"
 
-
+## SECTION 2
+<a href="https://imgur.com/5jISOoO"><img src="https://i.imgur.com/5jISOoO.png" title="source: imgur.com" /></a>
     
 
 
