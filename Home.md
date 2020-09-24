@@ -23,9 +23,9 @@ id, type, counter_name, counter_value, date_of_change, user_id
 - Field + Label for “Days used” 
 - Button called “Show users”.
        - when pressed, triggers a pop-up of a table with all the users that were active in that month
+       - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
 <a href="https://imgur.com/p3AGHcc"><img src="https://i.imgur.com/p3AGHcc.png" title="source: imgur.com" /></a>
 
-      - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
 - Button called "Switch to Section 2"
 
 
