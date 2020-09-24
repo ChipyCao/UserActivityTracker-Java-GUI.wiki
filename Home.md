@@ -15,15 +15,15 @@ id, type, counter_name, counter_value, date_of_change, user_id
 # JAVA GUI
 
 ## SECTION 1
--Lable1: "Month"
-    -next to it: A field with the current month
--Label2: “Nb users in X”, where X is the current month, 
-    -next to it: A field with the vlue of that number (e.g. 25) 
--Field + Label for “Days used” 
--Button called “Show users”.
+- Lable1: "Month"
+    - next to it: A field with the current month
+- Label2: “Nb users in X”, where X is the current month, 
+    - next to it: A field with the vlue of that number (e.g. 25) 
+- Field + Label for “Days used” 
+- Button called “Show users”.
        - when pressed, triggers a pop-up of a table with all the users that were active in that month
          - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
--Button called "Switch to Section 2"
+- Button called "Switch to Section 2"
 ![](https://imgur.com/Vlb47ac)
 
     
