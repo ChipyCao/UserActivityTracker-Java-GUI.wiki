@@ -40,11 +40,13 @@ id, type, counter_name, counter_value, date_of_change, user_id
 - A checkbox called: "All Users"
 - Two buttons:
     - Show selected counters: 
-        - If "All Users" is unticked, then we will display in another table, for the user selected in the previous table, all the counters that have been 
-        selected in the "Selected Counters" list.
+        - If "All Users" is ticked, then we will display in the second table, all the counters registered between the start and end date, for all users;
+        - If "All Users" is unticked, then we will display in the second table, all the counters from the "selected counters" list that have been 
+          registered between the start and end date, for the user selected in the previous table;
     - Show all counters
-            
-
+        - If "All Users" is ticked, then the button is disabled;
+        - If "All Users" is unticked, then we will display in the second table, all the counters registered between the start and end date, for the 
+          selected user.
 
 
 
