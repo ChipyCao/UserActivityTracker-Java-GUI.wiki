@@ -24,8 +24,8 @@ id, type, counter_name, counter_value, date_of_change, user_id
        - when pressed, triggers a pop-up of a table with all the users that were active in that month
          - this pop-up has a button called "export" that, when pressed will export the displayed table into an excel file
 - Button called "Switch to Section 2"
-![](https://imgur.com/Vlb47ac)
 
+![](<a href="https://imgur.com/Vlb47ac"><img src="https://i.imgur.com/Vlb47ac.png" title="source: imgur.com" /></a>)
     
 
 
