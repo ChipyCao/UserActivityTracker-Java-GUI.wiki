@@ -48,10 +48,11 @@ id, type, counter_name, counter_value, date_of_change, user_id
         - If "All Users" is unticked, then we will display in the second table, all the counters registered between the start and end date, for the 
           selected user.
 
-# DATABASE - MySQL Workbench
-
+# MySQL DATABASE - MySQL Workbench
+### Table of Counters
 <a href="https://imgur.com/lBCK9vs"><img src="https://i.imgur.com/lBCK9vs.png" title="source: imgur.com" /></a>
-
+### Table of Users
+<a href="https://imgur.com/8eOn6yS"><img src="https://i.imgur.com/8eOn6yS.png" title="source: imgur.com" /></a>
 
 
 
